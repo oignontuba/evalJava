@@ -39,8 +39,8 @@ public class Parking {
     /** Indice de la place occupée par ce véhicule, ou -1. */
     private int indexDe(String immatriculation) {
         for (int i = 0; i < places.length; i++) {
-            if (places[i].getImmatriculation() == immatriculation) {
-                return i;
+            if (places[i] != null && places[i].getImmatriculation().equals(immatriculation)) {
+            return i;
             }
         }
         return -1;
